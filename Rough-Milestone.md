@@ -24,6 +24,7 @@ concurrentエンジン(このレポジトリ)だけでなく、concurrent-world�
 - [ ] アポカリプス対応！
   - [ ] objectのIDingの変更
   - [ ] schemaの正規化
+  - [ ] streamのlocationSpecifier拡張
   - [ ] セーブデータ移行スクリプト
 - [ ] エンティティのエイリアス(ドメイン名など)
 
